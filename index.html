@@ -1,3 +1,57 @@
-<link rel="stylesheet" href="style.css">
-https://codepen.io/pen?template=mymaJwj
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXPLORER - World 01</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">EXPLORER.</div>
+    <div class="links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#games">Games</a>
+    </div>
+</nav>
+
+<section id="home">
+    <span class="tag">WORLD 01</span>
+    <h1>Explore the unknown.</h1>
+    <p>50 games. One coin. A new world.</p>
+    <button onclick="goGames()">Start Exploring</button>
+</section>
+
+<section id="about">
+    <span class="tag">THE MISSION</span>
+    <h1>About.</h1>
+    <p>there are 50 fun games , finish them take one coin and we will give you a link to the coin u can paste on the second website and we will start a new world</p>
+    <button onclick="goGames()">Play Games</button>
+</section>
+
+<section id="games">
+    <span class="tag">WORLD 01</span>
+    <h1>Games.</h1>
+    <p id="level"></p>
+
+    <div class="progress">
+        <div id="fill"></div>
+    </div>
+
+    <div class="game-card">
+        <h2 id="gameTitle"></h2>
+        <p id="instructions"></p>
+        <div id="arena"></div>
+        <p id="status"></p>
+    </div>
+
+    <div id="levels"></div>
+</section>
+
+<footer>EXPLORER. | WORLD 01</footer>
+
 <script src="script.js"></script>
+</body>
+</html>
