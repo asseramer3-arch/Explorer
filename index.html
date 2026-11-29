@@ -45,7 +45,9 @@
         <p id="instructions"></p>
         <div id="arena"></div>
         <p id="status"></p>
-<button type="button" onclick="window.location.reload()">↻ Restart Game</button>
+<button type="button" onclick="if(confirm('Reset all 50 games? Your progress will be lost.')){localStorage.removeItem('explorer50v1');window.location.reload();}">
+    ↻ Reset All Progress
+</button>
     </div>
 
     <div id="levels"></div>
